@@ -103,6 +103,7 @@ h2{
     text-align: center;
     margin-bottom: 30px;
     background: linear-gradient(to right, #4facfe, #4facfe);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     
